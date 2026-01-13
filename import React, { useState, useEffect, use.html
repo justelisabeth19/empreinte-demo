@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empreinte - Démonstration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Empreinte</h1>
+      <p>Démonstration de traduction artistique</p>
+    </header>
+
+    <div class="main-layout">
+      <!-- Control Panel -->
+      <div class="control-panel">
+        <div class="panel-card">
+          <h2>Paramètres de mouvement</h2>
+
+          <div class="controls-wrapper">
+            <!-- Distance -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Distance parcourue</span>
+                  <span class="label-description">→ Border radius</span>
+                </div>
+                <span id="distance-value">10.0 km</span>
+              </div>
+              <input type="range" id="distance" min="0" max="20" step="0.5" value="10" class="slider pink">
+            </div>
+
+            <!-- Vitesse -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Vitesse moyenne</span>
+                  <span class="label-description">→ Élongation</span>
+                </div>
+                <span id="vitesse-value">4.0 km/h</span>
+              </div>
+              <input type="range" id="vitesse" min="0" max="10" step="0.5" value="4" class="slider orange">
+            </div>
+
+            <!-- Lieux -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Nombre de lieux</span>
+                  <span class="label-description">→ Palette couleurs</span>
+                </div>
+                <span id="lieux-value">4</span>
+              </div>
+              <input type="range" id="lieux" min="1" max="8" step="1" value="4" class="slider purple">
+            </div>
+
+            <!-- Moment -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Moment de la journée</span>
+                  <span class="label-description">→ Luminosité</span>
+                </div>
+                <span id="moment-value">Soir</span>
+              </div>
+              <input type="range" id="moment" min="0" max="3" step="1" value="2" class="slider yellow">
+            </div>
+
+            <!-- Météo -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Conditions météo</span>
+                  <span class="label-description">→ Texture</span>
+                </div>
+                <span id="meteo-value">Ensoleillé</span>
+              </div>
+              <input type="range" id="meteo" min="0" max="3" step="1" value="0" class="slider blue">
+            </div>
+
+            <!-- Dénivelé -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Dénivelé</span>
+                  <span class="label-description">→ Gradient</span>
+                </div>
+                <span id="denivele-value">150 m</span>
+              </div>
+              <input type="range" id="denivele" min="0" max="500" step="10" value="150" class="slider green">
+            </div>
+
+            <!-- Type de marche -->
+            <div class="control-group">
+              <div class="control-header">
+                <div class="label-wrapper">
+                  <span class="label-title">Marche solo / collective</span>
+                  <span class="label-description">→ Couches imbriquées</span>
+                </div>
+                <span id="type-value">Mixte</span>
+              </div>
+              <input type="range" id="typeMarche" min="0" max="100" step="5" value="50" class="slider teal">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canvas -->
+      <div class="canvas-container">
+        <canvas id="empreinteCanvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
